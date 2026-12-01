@@ -133,7 +133,7 @@ const legendSections = [
     title: "Land Use Vision",
     layerId: "landuse",
     dataUrl:
-      "https://catalog.dvrpc.org/dataset/dvrpc-connections-2050-land-use-vision",
+      "https://catalog.dvrpc.org/dataset/update-connections-2050-land-use-vision",
     items: [
       { label: "Emerging Growth", color: "#d99241" },
       { label: "Greenspace Network", color: "#759f5f" },
